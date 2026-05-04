@@ -1,0 +1,60 @@
+`ifndef scoreboard_SV
+`define scoreboard_SV
+class scoreboard;
+    int pass_count;
+    int fail_count;
+
+    //new constructo
+    function new();
+        this.pass_count = 0;
+        this.fail_count = 0;
+    endfunction
+    parameter OR = 4'b0000 , AND = 4'b0001 , XOR = 4'b0010 , ADD = 4'b0011 , NOR = 4'b0100 , NAND = 4'b0101 , SLT = 4'b0110 , SUB = 4'b0111  , slr = 4'b1001 , sll = 4'b1000;
+
+    
+
+    function void compute_expected(transaction tr);
+        tr.result = 0;
+        case(tr.m)
+            OR: tr.result = tr.A | tr.B;
+            AND : tr.result = tr.A & tr.B;
+            XOR : tr.result = tr.A ^ tr.B;
+            ADD : tr.result = tr.A + tr.B;
+            NOR : tr.result = ~(tr.A | tr.B);
+            NAND :  tr.result = ~(tr.A & tr.B);
+            SLT : tr.result = ($signed(tr.A) < $signed(tr.B)) ? 32'b1 : 32'b0;
+            SUB : tr.result = tr.A - tr.B;
+            sll : tr.result = tr.B << tr.shamt;
+            slr : tr.result = tr.B >> tr.shamt;
+            default : tr.result = 32'b0;
+        endcase
+    endfunction
+
+    function void check(
+        transaction tr, 
+        bit [31:0] a_A,a_B,
+        bit[3:0] a_m,
+        bit [4:0] a_shamt,
+        bit [31:0] a_result
+    );
+        compute_expected(tr);
+        if(a_result !=== tr.result)begin
+            $display("FAIL | A=%32b  |||  B=%32b  |||  M=%04b   |||   shamt=%05b" , tr.A , tr.B , tr.m , tr.shamt);
+            $display("      Expected:result = %32b" , tr.result);
+            $display("      GOT:result = %32b", a_result);
+            fail_count++;
+        end
+        else begin
+            $display("PASS | A=%32b  |||  B=%32b  |||  M=%04b   |||   shamt=%05b" , a_A , a_B , a_m , a_shamt)
+            $display("      Expected:result = %32b" , tr.result);
+            $display("      GOT:result = %32b", a_result);
+            pass_count++;
+        end
+    endfunction
+    function void report();
+        $display("----------------------------------");
+        $display("Results: %0d PASS  |  %0d FAIL", pass_count, fail_count);
+        $display("----------------------------------");
+    endfunction
+endclass
+`endif

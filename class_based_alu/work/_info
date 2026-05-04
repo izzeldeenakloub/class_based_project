@@ -1,0 +1,189 @@
+m255
+K4
+z2
+!s12c _opt
+Z0 !s99 nomlopt
+!s11f vlog 2025.2 2025.05, May 31 2025
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+d/home/kloub/altera_pro/25.3.1/questa_fse/bin
+T_opt
+!i145 1
+!i144 0
+!s110 1777340266
+VOjH[^dPRedHW:1GR@`9e]2
+04 6 4 work tb_top fast 0
+=1-a841f4348e83-69f00f6a-1c576-99bb
+R0
+!s12f OEM100
+!s12b OEM100
+!s124 OEM10U2 
+!s135 nogc
+o-quiet -auto_acc_if_foreign -work work
+Z1 tCvgOpt 0
+n@_opt
+OL;O;2025.2;82
+vALU
+2ALU.v
+!s110 1777339175
+!i10b 1
+!s100 c3dDDIM[TmeUWV`9IiO=B3
+IP=^c4M1iCbAV8eW?YGBj61
+Z2 d/home/kloub/Desktop/PersonalProject/class_based_alu
+w1777329778
+8ALU.v
+FALU.v
+!i122 0
+L0 1 29
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+Z4 OL;L;2025.2;82
+r1
+!s85 0
+31
+!s108 1777339174.000000
+!s107 ALU.v|
+!s90 -reportprogress|300|ALU.v|
+!i113 0
+Z5 o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R1
+n@a@l@u
+Xgenerator_sv_unit
+2generator.sv
+Z6 DXx6 sv_std 3 std 0 22 @5XbY]_OacJl=`ToSm<M^0
+!s110 1777339413
+V@SMR>l?Ko<>]ZnEcS1G6g1
+r1
+!s85 0
+!i10b 1
+!s100 84R>mCWCb=50>kN2eoT:O0
+I@SMR>l?Ko<>]ZnEcS1G6g1
+!i103 1
+S1
+R2
+w1777339411
+8generator.sv
+Z7 Fgenerator.sv
+Z8 Ftransaction.sv
+!i122 2
+Z9 L0 8 0
+R4
+31
+!s108 1777339413.000000
+!s107 transaction.sv|generator.sv|
+!s90 -reportprogress|300|generator.sv|
+!i113 0
+R5
+R1
+Xscoreboard_sv_unit
+2scoreboard.sv
+R6
+!s110 1777340236
+VZ025Ijdnl7bQR00jW^WdB3
+r1
+!s85 0
+!i10b 1
+!s100 A;[YFJY7<G9oW0fN:COGT2
+IZ025Ijdnl7bQR00jW^WdB3
+!i103 1
+S1
+R2
+Z10 w1777340233
+8scoreboard.sv
+Z11 Fscoreboard.sv
+R8
+!i122 6
+R9
+R4
+31
+!s108 1777340236.000000
+!s107 transaction.sv|scoreboard.sv|
+!s90 -reportprogress|300|scoreboard.sv|
+!i113 0
+R5
+R1
+vtb_top
+Z12 2tb_top.sv
+R6
+DXx4 work 14 tb_top_sv_unit 0 22 I78Xei4Q;>noEm:^^<^jk3
+Z13 !s110 1777340250
+R3
+r1
+!s85 0
+!i10b 1
+!s100 W^nzOQzN3VW0YBVYo=USV2
+ITL2o0D_XVJOeakJbmT:eF3
+!s105 tb_top_sv_unit
+S1
+R2
+w1777339959
+Z14 8tb_top.sv
+Z15 Ftb_top.sv
+!i122 7
+L0 5 41
+R4
+31
+Z16 !s108 1777340250.000000
+Z17 !s107 scoreboard.sv|generator.sv|transaction.sv|tb_top.sv|
+Z18 !s90 -reportprogress|300|tb_top.sv|
+!i113 0
+R5
+R1
+Xtb_top_sv_unit
+R12
+R6
+R13
+VI78Xei4Q;>noEm:^^<^jk3
+r1
+!s85 0
+!i10b 1
+!s100 mbDMhY1z<Odi0k8g_]??81
+II78Xei4Q;>noEm:^^<^jk3
+!i103 1
+S1
+R2
+R10
+R14
+R15
+R8
+R7
+R11
+!i122 7
+R9
+R4
+31
+R16
+R17
+R18
+!i113 0
+R5
+R1
+Xtransaction_sv_unit
+2transaction.sv
+R6
+!s110 1777339264
+V^J3T1RK_bih]dXdTIDg^B0
+r1
+!s85 0
+!i10b 1
+!s100 VNjYmS0DYQD1l<;]U:bHg0
+I^J3T1RK_bih]dXdTIDg^B0
+!i103 1
+S1
+R2
+w1777339259
+8transaction.sv
+R8
+!i122 1
+R9
+R4
+31
+!s108 1777339264.000000
+!s107 transaction.sv|
+!s90 -reportprogress|300|transaction.sv|
+!i113 0
+R5
+R1

@@ -1,0 +1,216 @@
+m255
+K4
+z2
+Z0 !s12c _opt1
+Z1 !s99 nomlopt
+!s12c _opt2
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+!s11f vlog 2025.2 2025.05, May 31 2025
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z2 d/home/kloub/Desktop/PersonalProject/UVM
+T_opt1
+!i145 1
+!i144 0
+!s110 1777335934
+V3hF;h_NfC2XOGkT]EcAcd0
+Z3 04 9 4 work cu_tb_top fast 0
+=1-a841f4348e83-69effe7e-3efe8-7b77
+R1
+Z4 !s12f OEM100
+Z5 !s12b OEM100
+Z6 !s124 OEM10U2 
+Z7 !s135 nogc
+Z8 o-quiet -auto_acc_if_foreign -work work
+Z9 tCvgOpt 0
+n@_opt1
+Z10 OL;O;2025.2;82
+T_opt2
+!i145 1
+!i144 0
+!s110 1777211894
+Vzj0V7AMeTFSP0el;lhb_m1
+R3
+=1-a841f4348e83-69ee19f6-2935b-a917f
+R1
+R4
+R5
+R6
+R7
+R8
+R9
+n@_opt2
+R10
+R2
+vcontrolUnit
+2controlUnit.v
+!s110 1777335584
+!i10b 1
+!s100 J[mVlAYbgNEc]fdRWVG@21
+I7GdFUiEVch@ozzE?g@^zi0
+R2
+w1777156206
+8controlUnit.v
+FcontrolUnit.v
+!i122 25
+L0 1 94
+Z11 VDg1SIo80bB@j0V0VzS_@n1
+Z12 OL;L;2025.2;82
+r1
+!s85 0
+31
+!s108 1777335584.000000
+!s107 controlUnit.v|
+!s90 -reportprogress|300|controlUnit.v|
+!i113 0
+Z13 o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R9
+ncontrol@unit
+Xcu_generator_sv_unit
+Z14 2cu_generator.sv|cu_scoreboard.sv|cu_tb_top.sv|cu_transaction.sv
+Z15 DXx6 sv_std 3 std 0 22 @5XbY]_OacJl=`ToSm<M^0
+Z16 !s110 1777335915
+V9<A:5Y7^?KP<Q>c]4@S:[0
+r1
+!s85 0
+!i10b 1
+!s100 V>^Bg[DAbeZfob2ePiA>21
+I9<A:5Y7^?KP<Q>c]4@S:[0
+!i103 1
+S1
+R2
+Z17 w1777335911
+8cu_generator.sv
+Z18 Fcu_generator.sv
+Z19 Fcu_transaction.sv
+!i122 27
+Z20 L0 3 0
+R12
+31
+Z21 !s108 1777335915.000000
+Z22 !s107 cu_transaction.sv|cu_tb_top.sv|cu_scoreboard.sv|cu_generator.sv|
+Z23 !s90 -reportprogress|300|cu_generator.sv|cu_scoreboard.sv|cu_tb_top.sv|cu_transaction.sv|
+!i113 0
+R13
+R9
+Xcu_scoreboard_sv_unit
+R14
+R15
+R16
+V<;JcMkDlZbM[@Y_hIgPTW1
+r1
+!s85 0
+!i10b 1
+!s100 N9BYH7j=L?Baj8C4i7XJz2
+I<;JcMkDlZbM[@Y_hIgPTW1
+!i103 1
+S1
+R2
+w1777157584
+8cu_scoreboard.sv
+Z24 Fcu_scoreboard.sv
+R19
+!i122 27
+R20
+R12
+31
+R21
+R22
+R23
+!i113 0
+R13
+R9
+vcu_tb_top
+R14
+R15
+DXx4 work 17 cu_tb_top_sv_unit 0 22 SI@BfiR@aD_f`_4ZoREhz3
+R16
+R11
+r1
+!s85 0
+!i10b 1
+!s100 XE9Wi4=8K?<7Oe>ecz8Iz1
+I2LBzaWzD?Q<YjF56HUM_c1
+!s105 cu_tb_top_sv_unit
+S1
+R2
+w1777158573
+Z25 8cu_tb_top.sv
+Z26 Fcu_tb_top.sv
+!i122 27
+L0 6 60
+R12
+31
+R21
+R22
+R23
+!i113 0
+R13
+R9
+Xcu_tb_top_sv_unit
+R14
+R15
+R16
+VSI@BfiR@aD_f`_4ZoREhz3
+r1
+!s85 0
+!i10b 1
+!s100 AY_YoE108[QBbQQ?UO<fK1
+ISI@BfiR@aD_f`_4ZoREhz3
+!i103 1
+S1
+R2
+R17
+R25
+R26
+R19
+R18
+R24
+!i122 27
+R20
+R12
+31
+R21
+R22
+R23
+!i113 0
+R13
+R9
+Xcu_transaction_sv_unit
+R14
+R15
+R16
+V>C>dSlOOH3?j[@H=a6U2X1
+r1
+!s85 0
+!i10b 1
+!s100 oGH69`I7=`hlf4d=bI9WE1
+I>C>dSlOOH3?j[@H=a6U2X1
+!i103 1
+S1
+R2
+w1777157107
+8cu_transaction.sv
+R19
+!i122 27
+R20
+R12
+31
+R21
+R22
+R23
+!i113 0
+R13
+R9

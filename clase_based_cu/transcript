@@ -1,0 +1,1097 @@
+# //  Questa Altera Starter FPGA Edition-64
+# //  Version 2025.2 linux_x86_64 May 31 2025
+# //
+# // Unpublished work. Copyright 2025 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading project CLASS_BASED_VERIVICATION
+vlog cu_tb_top.sv
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 00:00:12 on Apr 26,2026
+# vlog -reportprogress 300 cu_tb_top.sv 
+# ** Note: (vlog-220) '/home/kloub/Desktop/PersonalProject/UVM/CLASS_BASED_VERIVICATION.mpf' is used as the ini file.
+# End time: 00:00:12 on Apr 26,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim work.cu_tb_top.sv
+# ** Note: (vsim-220) '/home/kloub/Desktop/PersonalProject/UVM/CLASS_BASED_VERIVICATION.mpf' is used as the ini file.
+# vsim work.cu_tb_top.sv 
+# Start time: 00:00:26 on Apr 26,2026
+# ** Error (suppressible): (vsim-19) Failed to access library 'work.cu_tb_top' at "work.cu_tb_top".
+# No such file or directory. (errno = ENOENT)
+# Error loading design
+# End time: 00:00:26 on Apr 26,2026, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 4
+vdir work
+# ** Error: (vdir-11) Could not find work.work.
+# Errors: 1, Warnings: 0
+vdir .
+# ** Error: (vdir-11) Could not find work...
+# Errors: 1, Warnings: 0
+vlib work
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+vmap work work
+# Questa Altera Starter FPGA Edition-64 vmap 2025.2 Lib Mapping Utility 2025.05 May 31 2025
+# vmap work work 
+# ** Note: (vmap-220) '/home/kloub/Desktop/PersonalProject/UVM/CLASS_BASED_VERIVICATION.mpf' is used as the ini file.
+# Modifying /home/kloub/Desktop/PersonalProject/UVM/CLASS_BASED_VERIVICATION.mpf
+vlog cu_tb_top.sv
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 00:03:01 on Apr 26,2026
+# vlog -reportprogress 300 cu_tb_top.sv 
+# ** Note: (vlog-220) '/home/kloub/Desktop/PersonalProject/UVM/CLASS_BASED_VERIVICATION.mpf' is used as the ini file.
+# End time: 00:03:01 on Apr 26,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim cu_tb_top.sv
+# OpenFile cu_tb_top.sv
+OpenFile cu_tb_top.sv
+vsim cu_tb_top.sv
+# OpenFile cu_tb_top.sv
+run -all
+# No Design Loaded!
+vsim work.cu_tb_top
+# ** Note: (vsim-220) '/home/kloub/Desktop/PersonalProject/UVM/CLASS_BASED_VERIVICATION.mpf' is used as the ini file.
+# vsim work.cu_tb_top 
+# Start time: 00:04:07 on Apr 26,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Note: (vopt-220) '/home/kloub/Desktop/PersonalProject/UVM/CLASS_BASED_VERIVICATION.mpf' is used as the ini file.
+# ** Error: (vopt-11) Could not find work.cu_tb_top.
+# Optimization failed
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=1, Warnings=0.
+# Error loading design
+# End time: 00:04:07 on Apr 26,2026, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 1
+vlog cu_tb_top.sv
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 00:05:14 on Apr 26,2026
+# vlog -reportprogress 300 cu_tb_top.sv 
+# ** Note: (vlog-220) '/home/kloub/Desktop/PersonalProject/UVM/CLASS_BASED_VERIVICATION.mpf' is used as the ini file.
+# -- Compiling package cu_tb_top_sv_unit
+# -- Compiling module cu_tb_top
+# 
+# Top level modules:
+# 	cu_tb_top
+# End time: 00:05:14 on Apr 26,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim work.cu_tb_top
+# ** Note: (vsim-220) '/home/kloub/Desktop/PersonalProject/UVM/CLASS_BASED_VERIVICATION.mpf' is used as the ini file.
+# vsim work.cu_tb_top 
+# Start time: 00:05:42 on Apr 26,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Note: (vopt-220) '/home/kloub/Desktop/PersonalProject/UVM/CLASS_BASED_VERIVICATION.mpf' is used as the ini file.
+# Loading sv_std.std
+# Loading work.cu_tb_top_sv_unit(fast)
+# Loading work.cu_tb_top(fast)
+run -all
+# inside constructor
+# value of data = a and id = 0 
+# value of data = 14 and id = 1 
+clear
+# [H[2J[3J
+clc
+# invalid command name "clc"
+cls
+# invalid command name "cls"
+quit -sim
+# End time: 00:06:32 on Apr 26,2026, Elapsed time: 0:00:50
+# Errors: 0, Warnings: 1
+.main clear
+vlog controlUnit.v cu_transaction.sv cu_generator.sv cu_tb_top.sv cu_scoreboard.sv
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 01:18:28 on Apr 26,2026
+# vlog -reportprogress 300 controlUnit.v cu_transaction.sv cu_generator.sv cu_tb_top.sv cu_scoreboard.sv 
+# ** Note: (vlog-220) '/home/kloub/Desktop/PersonalProject/UVM/CLASS_BASED_VERIVICATION.mpf' is used as the ini file.
+# -- Compiling module controlUnit
+# ** Warning: controlUnit.v(54): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# ** Error: cu_transaction.sv(2): (vlog-2294) The 'var' keyword is missing.
+# ** Error: cu_transaction.sv(3): (vlog-2294) The 'var' keyword is missing.
+# ** Error: cu_transaction.sv(16): (vlog-2730) Undefined variable: 'display'.
+# ** Error: (vlog-13069) cu_transaction.sv(16): near "(": syntax error, unexpected '('.
+# ** Error: ** while parsing file included at cu_generator.sv(1)
+# ** at cu_transaction.sv(2): (vlog-2294) The 'var' keyword is missing.
+# ** Error: ** while parsing file included at cu_generator.sv(1)
+# ** at cu_transaction.sv(3): (vlog-2294) The 'var' keyword is missing.
+# ** Error: ** while parsing file included at cu_generator.sv(1)
+# ** at cu_transaction.sv(16): (vlog-2730) Undefined variable: 'display'.
+# ** Error: (vlog-13069) ** while parsing file included at cu_generator.sv(1)
+# ** at cu_transaction.sv(16): near "(": syntax error, unexpected '('.
+# ** Error: cu_generator.sv(7): Illegal declaration after the statement near line '16'.  Declarations must precede statements.  Look for stray semicolons.
+# ** Error: cu_generator.sv(8): (vlog-2730) Undefined variable: 'n'.
+# ** Error: cu_generator.sv(17): (vlog-2730) Undefined variable: 'num_transactions'.
+# ** Error: cu_generator.sv(35): (vlog-2730) Undefined variable: 'opcodes'.
+# ** Error: cu_generator.sv(44): Illegal declaration after the statement near line '35'.  Declarations must precede statements.  Look for stray semicolons.
+# ** Error: (vlog-13069) cu_generator.sv(47): near "end": syntax error, unexpected end.
+# ** Error: ** while parsing file included at cu_tb_top.sv(1)
+# ** at cu_transaction.sv(1): (vlog-2426) Typedef 'cu_transaction' multiply defined. Previous definition found at 'cu_transaction.sv(1)'.
+# ** Error: ** while parsing file included at cu_tb_top.sv(1)
+# ** at cu_transaction.sv(2): (vlog-2294) The 'var' keyword is missing.
+# ** Error: ** while parsing file included at cu_tb_top.sv(1)
+# ** at cu_transaction.sv(3): (vlog-2294) The 'var' keyword is missing.
+# ** Error: ** while parsing file included at cu_tb_top.sv(1)
+# ** at cu_transaction.sv(16): (vlog-2730) Undefined variable: 'display'.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(1)
+# ** at cu_transaction.sv(16): near "(": syntax error, unexpected '('.
+# ** Error: ** while parsing file included at cu_tb_top.sv(2)
+# ** while parsing file included at cu_generator.sv(1)
+# ** at cu_transaction.sv(10): Illegal declaration after the statement near line '3'.  Declarations must precede statements.  Look for stray semicolons.
+# ** Error: ** while parsing file included at cu_tb_top.sv(2)
+# ** while parsing file included at cu_generator.sv(1)
+# ** at cu_transaction.sv(15): 'print' already exists; must not be redefined as a function.
+# ** Error: ** while parsing file included at cu_tb_top.sv(2)
+# ** while parsing file included at cu_generator.sv(1)
+# ** at cu_transaction.sv(16): (vlog-2730) Undefined variable: 'display'.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(2)
+# ** while parsing file included at cu_generator.sv(1)
+# ** at cu_transaction.sv(16): near "(": syntax error, unexpected '('.
+# ** Error: ** while parsing file included at cu_tb_top.sv(2)
+# ** at cu_generator.sv(7): Illegal declaration after the statement near line '16'.  Declarations must precede statements.  Look for stray semicolons.
+# ** Error: ** while parsing file included at cu_tb_top.sv(2)
+# ** at cu_generator.sv(8): (vlog-2730) Undefined variable: 'n'.
+# ** Error: ** while parsing file included at cu_tb_top.sv(2)
+# ** at cu_generator.sv(17): (vlog-2730) Undefined variable: 'num_transactions'.
+# ** Error: ** while parsing file included at cu_tb_top.sv(2)
+# ** at cu_generator.sv(35): (vlog-2730) Undefined variable: 'opcodes'.
+# ** Error: ** while parsing file included at cu_tb_top.sv(2)
+# ** at cu_generator.sv(44): Illegal declaration after the statement near line '35'.  Declarations must precede statements.  Look for stray semicolons.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(2)
+# ** at cu_generator.sv(47): near "end": syntax error, unexpected end.
+# ** Error: ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(1): Cannot find `include file "cu_transactions.sv" in directories:
+#     /home/kloub/altera_lite/25.1std/questa_fse/ovm-2.1.2/../verilog_src/ovm-2.1.2/src, /home/kloub/altera_lite/25.1std/questa_fse/uvm-1.1d/../verilog_src/uvm-1.1d/src
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(29): near ";": syntax error, unexpected ';', expecting ',' or ':'.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(47): near "6": syntax error, unexpected INTEGER NUMBER.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(47): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(48): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(49): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(50): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(51): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(53): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(54): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(55): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(56): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(57): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(59): near "end": syntax error, unexpected end.
+# ** Error: cu_scoreboard.sv(1): Cannot find `include file "cu_transactions.sv" in directories:
+#     /home/kloub/altera_lite/25.1std/questa_fse/ovm-2.1.2/../verilog_src/ovm-2.1.2/src, /home/kloub/altera_lite/25.1std/questa_fse/uvm-1.1d/../verilog_src/uvm-1.1d/src
+# ** Error: cu_scoreboard.sv(3): (vlog-2426) Typedef 'cu_scoreboard' multiply defined. Previous definition found at 'cu_scoreboard.sv(3)'.
+# ** Error: (vlog-13069) cu_scoreboard.sv(29): near ";": syntax error, unexpected ';', expecting ',' or ':'.
+# ** Error: (vlog-13069) cu_scoreboard.sv(47): near "6": syntax error, unexpected INTEGER NUMBER.
+# ** Error: (vlog-13069) cu_scoreboard.sv(47): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(48): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(49): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(50): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(51): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(53): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(54): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(55): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(56): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(57): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(59): near "end": syntax error, unexpected end.
+# End time: 01:18:28 on Apr 26,2026, Elapsed time: 0:00:00
+# Errors: 58, Warnings: 1
+# /home/kloub/altera_lite/25.1std/questa_fse/linux_x86_64/vlog failed.
+vlog controlUnit.v cu_transaction.sv cu_generator.sv cu_tb_top.sv cu_scoreboard.sv
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 01:20:27 on Apr 26,2026
+# vlog -reportprogress 300 controlUnit.v cu_transaction.sv cu_generator.sv cu_tb_top.sv cu_scoreboard.sv 
+# ** Note: (vlog-220) '/home/kloub/Desktop/PersonalProject/UVM/CLASS_BASED_VERIVICATION.mpf' is used as the ini file.
+# -- Compiling module controlUnit
+# ** Warning: controlUnit.v(54): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# -- Compiling package cu_transaction_sv_unit
+# ** Error: cu_generator.sv(35): (vlog-2730) Undefined variable: 'opcodes'.
+# ** Error: cu_generator.sv(44): Illegal declaration after the statement near line '35'.  Declarations must precede statements.  Look for stray semicolons.
+# ** Error: (vlog-13069) cu_generator.sv(47): near "end": syntax error, unexpected end.
+# ** Error: ** while parsing file included at cu_tb_top.sv(1)
+# ** at cu_transaction.sv(1): (vlog-2426) Typedef 'cu_transaction' multiply defined. Previous definition found at 'cu_transaction.sv(1)'.
+# ** Error: ** while parsing file included at cu_tb_top.sv(2)
+# ** while parsing file included at cu_generator.sv(1)
+# ** at cu_transaction.sv(1): (vlog-2426) Typedef 'cu_transaction' multiply defined. Previous definition found at 'cu_transaction.sv(1)'.
+# ** Error: ** while parsing file included at cu_tb_top.sv(2)
+# ** at cu_generator.sv(3): (vlog-2426) Typedef 'cu_generator' multiply defined. Previous definition found at 'cu_generator.sv(3)'.
+# ** Error: ** while parsing file included at cu_tb_top.sv(2)
+# ** at cu_generator.sv(35): (vlog-2730) Undefined variable: 'opcodes'.
+# ** Error: ** while parsing file included at cu_tb_top.sv(2)
+# ** at cu_generator.sv(44): Illegal declaration after the statement near line '35'.  Declarations must precede statements.  Look for stray semicolons.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(2)
+# ** at cu_generator.sv(47): near "end": syntax error, unexpected end.
+# ** Error: ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(1): Cannot find `include file "cu_transactions.sv" in directories:
+#     /home/kloub/altera_lite/25.1std/questa_fse/ovm-2.1.2/../verilog_src/ovm-2.1.2/src, /home/kloub/altera_lite/25.1std/questa_fse/uvm-1.1d/../verilog_src/uvm-1.1d/src
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(29): near ";": syntax error, unexpected ';', expecting ',' or ':'.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(47): near "6": syntax error, unexpected INTEGER NUMBER.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(47): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(48): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(49): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(50): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(51): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(53): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(54): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(55): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(56): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(57): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(59): near "end": syntax error, unexpected end.
+# ** Error: cu_scoreboard.sv(1): Cannot find `include file "cu_transactions.sv" in directories:
+#     /home/kloub/altera_lite/25.1std/questa_fse/ovm-2.1.2/../verilog_src/ovm-2.1.2/src, /home/kloub/altera_lite/25.1std/questa_fse/uvm-1.1d/../verilog_src/uvm-1.1d/src
+# ** Error: cu_scoreboard.sv(3): (vlog-2426) Typedef 'cu_scoreboard' multiply defined. Previous definition found at 'cu_scoreboard.sv(3)'.
+# ** Error: (vlog-13069) cu_scoreboard.sv(29): near ";": syntax error, unexpected ';', expecting ',' or ':'.
+# ** Error: (vlog-13069) cu_scoreboard.sv(47): near "6": syntax error, unexpected INTEGER NUMBER.
+# ** Error: (vlog-13069) cu_scoreboard.sv(47): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(48): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(49): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(50): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(51): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(53): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(54): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(55): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(56): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(57): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(59): near "end": syntax error, unexpected end.
+# End time: 01:20:27 on Apr 26,2026, Elapsed time: 0:00:00
+# Errors: 38, Warnings: 1
+# /home/kloub/altera_lite/25.1std/questa_fse/linux_x86_64/vlog failed.
+vlog controlUnit.v cu_transaction.sv cu_generator.sv cu_tb_top.sv cu_scoreboard.sv
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 01:22:12 on Apr 26,2026
+# vlog -reportprogress 300 controlUnit.v cu_transaction.sv cu_generator.sv cu_tb_top.sv cu_scoreboard.sv 
+# ** Note: (vlog-220) '/home/kloub/Desktop/PersonalProject/UVM/CLASS_BASED_VERIVICATION.mpf' is used as the ini file.
+# -- Compiling module controlUnit
+# ** Warning: controlUnit.v(54): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# -- Compiling package cu_transaction_sv_unit
+# ** Error: cu_generator.sv(35): (vlog-2730) Undefined variable: 'opcodes'.
+# ** Error: cu_generator.sv(44): Illegal declaration after the statement near line '35'.  Declarations must precede statements.  Look for stray semicolons.
+# ** Error: (vlog-13069) cu_generator.sv(47): near "end": syntax error, unexpected end.
+# ** Error: ** while parsing file included at cu_tb_top.sv(1)
+# ** at cu_transaction.sv(1): (vlog-2426) Typedef 'cu_transaction' multiply defined. Previous definition found at 'cu_transaction.sv(1)'.
+# ** Error: ** while parsing file included at cu_tb_top.sv(2)
+# ** while parsing file included at cu_generator.sv(1)
+# ** at cu_transaction.sv(1): (vlog-2426) Typedef 'cu_transaction' multiply defined. Previous definition found at 'cu_transaction.sv(1)'.
+# ** Error: ** while parsing file included at cu_tb_top.sv(2)
+# ** at cu_generator.sv(3): (vlog-2426) Typedef 'cu_generator' multiply defined. Previous definition found at 'cu_generator.sv(3)'.
+# ** Error: ** while parsing file included at cu_tb_top.sv(2)
+# ** at cu_generator.sv(35): (vlog-2730) Undefined variable: 'opcodes'.
+# ** Error: ** while parsing file included at cu_tb_top.sv(2)
+# ** at cu_generator.sv(44): Illegal declaration after the statement near line '35'.  Declarations must precede statements.  Look for stray semicolons.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(2)
+# ** at cu_generator.sv(47): near "end": syntax error, unexpected end.
+# ** Error: ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(1): Cannot find `include file "cu_transactions.sv" in directories:
+#     /home/kloub/altera_lite/25.1std/questa_fse/ovm-2.1.2/../verilog_src/ovm-2.1.2/src, /home/kloub/altera_lite/25.1std/questa_fse/uvm-1.1d/../verilog_src/uvm-1.1d/src
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(29): near ";": syntax error, unexpected ';', expecting ',' or ':'.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(47): near "6": syntax error, unexpected INTEGER NUMBER.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(47): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(48): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(49): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(50): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(51): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(53): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(54): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(55): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(56): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(57): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(59): near "end": syntax error, unexpected end.
+# ** Error: cu_scoreboard.sv(1): Cannot find `include file "cu_transactions.sv" in directories:
+#     /home/kloub/altera_lite/25.1std/questa_fse/ovm-2.1.2/../verilog_src/ovm-2.1.2/src, /home/kloub/altera_lite/25.1std/questa_fse/uvm-1.1d/../verilog_src/uvm-1.1d/src
+# ** Error: cu_scoreboard.sv(3): (vlog-2426) Typedef 'cu_scoreboard' multiply defined. Previous definition found at 'cu_scoreboard.sv(3)'.
+# ** Error: (vlog-13069) cu_scoreboard.sv(29): near ";": syntax error, unexpected ';', expecting ',' or ':'.
+# ** Error: (vlog-13069) cu_scoreboard.sv(47): near "6": syntax error, unexpected INTEGER NUMBER.
+# ** Error: (vlog-13069) cu_scoreboard.sv(47): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(48): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(49): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(50): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(51): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(53): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(54): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(55): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(56): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(57): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(59): near "end": syntax error, unexpected end.
+# End time: 01:22:12 on Apr 26,2026, Elapsed time: 0:00:00
+# Errors: 38, Warnings: 1
+# /home/kloub/altera_lite/25.1std/questa_fse/linux_x86_64/vlog failed.
+.main clear
+vlog controlUnit.v cu_transaction.sv cu_generator.sv cu_tb_top.sv cu_scoreboard.sv
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 01:22:42 on Apr 26,2026
+# vlog -reportprogress 300 controlUnit.v cu_transaction.sv cu_generator.sv cu_tb_top.sv cu_scoreboard.sv 
+# ** Note: (vlog-220) '/home/kloub/Desktop/PersonalProject/UVM/CLASS_BASED_VERIVICATION.mpf' is used as the ini file.
+# -- Compiling module controlUnit
+# ** Warning: controlUnit.v(54): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# -- Compiling package cu_transaction_sv_unit
+# ** Error: cu_generator.sv(35): (vlog-2730) Undefined variable: 'opcodes'.
+# ** Error: cu_generator.sv(44): Illegal declaration after the statement near line '35'.  Declarations must precede statements.  Look for stray semicolons.
+# ** Error: (vlog-13069) cu_generator.sv(47): near "end": syntax error, unexpected end.
+# ** Error: ** while parsing file included at cu_tb_top.sv(1)
+# ** at cu_transaction.sv(1): (vlog-2426) Typedef 'cu_transaction' multiply defined. Previous definition found at 'cu_transaction.sv(1)'.
+# ** Error: ** while parsing file included at cu_tb_top.sv(2)
+# ** while parsing file included at cu_generator.sv(1)
+# ** at cu_transaction.sv(1): (vlog-2426) Typedef 'cu_transaction' multiply defined. Previous definition found at 'cu_transaction.sv(1)'.
+# ** Error: ** while parsing file included at cu_tb_top.sv(2)
+# ** at cu_generator.sv(3): (vlog-2426) Typedef 'cu_generator' multiply defined. Previous definition found at 'cu_generator.sv(3)'.
+# ** Error: ** while parsing file included at cu_tb_top.sv(2)
+# ** at cu_generator.sv(35): (vlog-2730) Undefined variable: 'opcodes'.
+# ** Error: ** while parsing file included at cu_tb_top.sv(2)
+# ** at cu_generator.sv(44): Illegal declaration after the statement near line '35'.  Declarations must precede statements.  Look for stray semicolons.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(2)
+# ** at cu_generator.sv(47): near "end": syntax error, unexpected end.
+# ** Error: ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(1): Cannot find `include file "cu_transactions.sv" in directories:
+#     /home/kloub/altera_lite/25.1std/questa_fse/ovm-2.1.2/../verilog_src/ovm-2.1.2/src, /home/kloub/altera_lite/25.1std/questa_fse/uvm-1.1d/../verilog_src/uvm-1.1d/src
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(29): near ";": syntax error, unexpected ';', expecting ',' or ':'.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(47): near "6": syntax error, unexpected INTEGER NUMBER.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(47): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(48): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(49): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(50): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(51): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(53): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(54): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(55): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(56): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(57): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(59): near "end": syntax error, unexpected end.
+# ** Error: cu_scoreboard.sv(1): Cannot find `include file "cu_transactions.sv" in directories:
+#     /home/kloub/altera_lite/25.1std/questa_fse/ovm-2.1.2/../verilog_src/ovm-2.1.2/src, /home/kloub/altera_lite/25.1std/questa_fse/uvm-1.1d/../verilog_src/uvm-1.1d/src
+# ** Error: cu_scoreboard.sv(3): (vlog-2426) Typedef 'cu_scoreboard' multiply defined. Previous definition found at 'cu_scoreboard.sv(3)'.
+# ** Error: (vlog-13069) cu_scoreboard.sv(29): near ";": syntax error, unexpected ';', expecting ',' or ':'.
+# ** Error: (vlog-13069) cu_scoreboard.sv(47): near "6": syntax error, unexpected INTEGER NUMBER.
+# ** Error: (vlog-13069) cu_scoreboard.sv(47): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(48): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(49): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(50): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(51): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(53): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(54): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(55): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(56): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(57): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(59): near "end": syntax error, unexpected end.
+# End time: 01:22:42 on Apr 26,2026, Elapsed time: 0:00:00
+# Errors: 38, Warnings: 1
+# /home/kloub/altera_lite/25.1std/questa_fse/linux_x86_64/vlog failed.
+.main clear
+vlog controlUnit.v cu_transaction.sv cu_generator.sv cu_tb_top.sv cu_scoreboard.sv
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 01:23:49 on Apr 26,2026
+# vlog -reportprogress 300 controlUnit.v cu_transaction.sv cu_generator.sv cu_tb_top.sv cu_scoreboard.sv 
+# ** Note: (vlog-220) '/home/kloub/Desktop/PersonalProject/UVM/CLASS_BASED_VERIVICATION.mpf' is used as the ini file.
+# -- Compiling module controlUnit
+# ** Warning: controlUnit.v(54): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# -- Compiling package cu_transaction_sv_unit
+# ** Error: cu_generator.sv(44): Illegal declaration after the statement near line '35'.  Declarations must precede statements.  Look for stray semicolons.
+# ** Error: (vlog-13069) cu_generator.sv(47): near "end": syntax error, unexpected end.
+# ** Error: ** while parsing file included at cu_tb_top.sv(1)
+# ** at cu_transaction.sv(1): (vlog-2426) Typedef 'cu_transaction' multiply defined. Previous definition found at 'cu_transaction.sv(1)'.
+# ** Error: ** while parsing file included at cu_tb_top.sv(2)
+# ** while parsing file included at cu_generator.sv(1)
+# ** at cu_transaction.sv(1): (vlog-2426) Typedef 'cu_transaction' multiply defined. Previous definition found at 'cu_transaction.sv(1)'.
+# ** Error: ** while parsing file included at cu_tb_top.sv(2)
+# ** at cu_generator.sv(3): (vlog-2426) Typedef 'cu_generator' multiply defined. Previous definition found at 'cu_generator.sv(3)'.
+# ** Error: ** while parsing file included at cu_tb_top.sv(2)
+# ** at cu_generator.sv(44): Illegal declaration after the statement near line '35'.  Declarations must precede statements.  Look for stray semicolons.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(2)
+# ** at cu_generator.sv(47): near "end": syntax error, unexpected end.
+# ** Error: ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(1): Cannot find `include file "cu_transactions.sv" in directories:
+#     /home/kloub/altera_lite/25.1std/questa_fse/ovm-2.1.2/../verilog_src/ovm-2.1.2/src, /home/kloub/altera_lite/25.1std/questa_fse/uvm-1.1d/../verilog_src/uvm-1.1d/src
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(29): near ";": syntax error, unexpected ';', expecting ',' or ':'.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(47): near "6": syntax error, unexpected INTEGER NUMBER.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(47): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(48): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(49): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(50): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(51): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(53): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(54): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(55): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(56): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(57): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(59): near "end": syntax error, unexpected end.
+# ** Error: cu_scoreboard.sv(1): Cannot find `include file "cu_transactions.sv" in directories:
+#     /home/kloub/altera_lite/25.1std/questa_fse/ovm-2.1.2/../verilog_src/ovm-2.1.2/src, /home/kloub/altera_lite/25.1std/questa_fse/uvm-1.1d/../verilog_src/uvm-1.1d/src
+# ** Error: cu_scoreboard.sv(3): (vlog-2426) Typedef 'cu_scoreboard' multiply defined. Previous definition found at 'cu_scoreboard.sv(3)'.
+# ** Error: (vlog-13069) cu_scoreboard.sv(29): near ";": syntax error, unexpected ';', expecting ',' or ':'.
+# ** Error: (vlog-13069) cu_scoreboard.sv(47): near "6": syntax error, unexpected INTEGER NUMBER.
+# ** Error: (vlog-13069) cu_scoreboard.sv(47): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(48): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(49): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(50): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(51): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(53): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(54): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(55): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(56): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(57): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(59): near "end": syntax error, unexpected end.
+# End time: 01:23:49 on Apr 26,2026, Elapsed time: 0:00:00
+# Errors: 36, Warnings: 1
+# /home/kloub/altera_lite/25.1std/questa_fse/linux_x86_64/vlog failed.
+.main clear
+vlog controlUnit.v cu_transaction.sv cu_generator.sv cu_tb_top.sv cu_scoreboard.sv
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 01:26:15 on Apr 26,2026
+# vlog -reportprogress 300 controlUnit.v cu_transaction.sv cu_generator.sv cu_tb_top.sv cu_scoreboard.sv 
+# ** Note: (vlog-220) '/home/kloub/Desktop/PersonalProject/UVM/CLASS_BASED_VERIVICATION.mpf' is used as the ini file.
+# -- Compiling module controlUnit
+# ** Warning: controlUnit.v(54): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# -- Compiling package cu_transaction_sv_unit
+# -- Compiling package cu_generator_sv_unit
+# ** Error (suppressible): cu_generator.sv(18): (vlog-13266) No actual value has been specified for a formal argument 'opcode' that does not have a default value.
+# ** Error (suppressible): cu_generator.sv(18): (vlog-13266) No actual value has been specified for a formal argument 'func' that does not have a default value.
+# End time: 01:26:15 on Apr 26,2026, Elapsed time: 0:00:00
+# Errors: 2, Warnings: 1
+# /home/kloub/altera_lite/25.1std/questa_fse/linux_x86_64/vlog failed.
+vlog controlUnit.v cu_transaction.sv cu_generator.sv cu_tb_top.sv cu_scoreboard.sv
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 01:30:52 on Apr 26,2026
+# vlog -reportprogress 300 controlUnit.v cu_transaction.sv cu_generator.sv cu_tb_top.sv cu_scoreboard.sv 
+# ** Note: (vlog-220) '/home/kloub/Desktop/PersonalProject/UVM/CLASS_BASED_VERIVICATION.mpf' is used as the ini file.
+# -- Compiling module controlUnit
+# -- Compiling package cu_transaction_sv_unit
+# -- Compiling package cu_generator_sv_unit
+# ** Error: ** while parsing file included at cu_tb_top.sv(2)
+# ** while parsing file included at cu_generator.sv(1)
+# ** at cu_transaction.sv(1): (vlog-2426) Typedef 'cu_transaction' multiply defined. Previous definition found at 'cu_transaction.sv(1)'.
+# ** Error: ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(1): Cannot find `include file "cu_transactions.sv" in directories:
+#     /home/kloub/altera_lite/25.1std/questa_fse/ovm-2.1.2/../verilog_src/ovm-2.1.2/src, /home/kloub/altera_lite/25.1std/questa_fse/uvm-1.1d/../verilog_src/uvm-1.1d/src
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(29): near ";": syntax error, unexpected ';', expecting ',' or ':'.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(47): near "6": syntax error, unexpected INTEGER NUMBER.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(47): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(48): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(49): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(50): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(51): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(53): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(54): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(55): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(56): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(57): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(59): near "end": syntax error, unexpected end.
+# ** Error: cu_scoreboard.sv(1): Cannot find `include file "cu_transactions.sv" in directories:
+#     /home/kloub/altera_lite/25.1std/questa_fse/ovm-2.1.2/../verilog_src/ovm-2.1.2/src, /home/kloub/altera_lite/25.1std/questa_fse/uvm-1.1d/../verilog_src/uvm-1.1d/src
+# ** Error: cu_scoreboard.sv(3): (vlog-2426) Typedef 'cu_scoreboard' multiply defined. Previous definition found at 'cu_scoreboard.sv(3)'.
+# ** Error: (vlog-13069) cu_scoreboard.sv(29): near ";": syntax error, unexpected ';', expecting ',' or ':'.
+# ** Error: (vlog-13069) cu_scoreboard.sv(47): near "6": syntax error, unexpected INTEGER NUMBER.
+# ** Error: (vlog-13069) cu_scoreboard.sv(47): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(48): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(49): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(50): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(51): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(53): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(54): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(55): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(56): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(57): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(59): near "end": syntax error, unexpected end.
+# End time: 01:30:52 on Apr 26,2026, Elapsed time: 0:00:00
+# Errors: 30, Warnings: 0
+# /home/kloub/altera_lite/25.1std/questa_fse/linux_x86_64/vlog failed.
+.main clear
+vlog controlUnit.v cu_transaction.sv cu_generator.sv cu_tb_top.sv cu_scoreboard.sv
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 01:31:17 on Apr 26,2026
+# vlog -reportprogress 300 controlUnit.v cu_transaction.sv cu_generator.sv cu_tb_top.sv cu_scoreboard.sv 
+# ** Note: (vlog-220) '/home/kloub/Desktop/PersonalProject/UVM/CLASS_BASED_VERIVICATION.mpf' is used as the ini file.
+# -- Compiling module controlUnit
+# -- Compiling package cu_transaction_sv_unit
+# -- Compiling package cu_generator_sv_unit
+# ** Error: ** while parsing file included at cu_tb_top.sv(2)
+# ** while parsing file included at cu_generator.sv(1)
+# ** at cu_transaction.sv(1): (vlog-2426) Typedef 'cu_transaction' multiply defined. Previous definition found at 'cu_transaction.sv(1)'.
+# ** Error: ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(1): Cannot find `include file "cu_transactions.sv" in directories:
+#     /home/kloub/altera_lite/25.1std/questa_fse/ovm-2.1.2/../verilog_src/ovm-2.1.2/src, /home/kloub/altera_lite/25.1std/questa_fse/uvm-1.1d/../verilog_src/uvm-1.1d/src
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(29): near ";": syntax error, unexpected ';', expecting ',' or ':'.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(47): near "6": syntax error, unexpected INTEGER NUMBER.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(47): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(48): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(49): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(50): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(51): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(53): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(54): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(55): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(56): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(57): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(59): near "end": syntax error, unexpected end.
+# ** Error: cu_scoreboard.sv(1): Cannot find `include file "cu_transactions.sv" in directories:
+#     /home/kloub/altera_lite/25.1std/questa_fse/ovm-2.1.2/../verilog_src/ovm-2.1.2/src, /home/kloub/altera_lite/25.1std/questa_fse/uvm-1.1d/../verilog_src/uvm-1.1d/src
+# ** Error: cu_scoreboard.sv(3): (vlog-2426) Typedef 'cu_scoreboard' multiply defined. Previous definition found at 'cu_scoreboard.sv(3)'.
+# ** Error: (vlog-13069) cu_scoreboard.sv(29): near ";": syntax error, unexpected ';', expecting ',' or ':'.
+# ** Error: (vlog-13069) cu_scoreboard.sv(47): near "6": syntax error, unexpected INTEGER NUMBER.
+# ** Error: (vlog-13069) cu_scoreboard.sv(47): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(48): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(49): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(50): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(51): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(53): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(54): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(55): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(56): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(57): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(59): near "end": syntax error, unexpected end.
+# End time: 01:31:17 on Apr 26,2026, Elapsed time: 0:00:00
+# Errors: 30, Warnings: 0
+# /home/kloub/altera_lite/25.1std/questa_fse/linux_x86_64/vlog failed.
+.main clear
+vlog controlUnit.v cu_transaction.sv cu_generator.sv cu_tb_top.sv cu_scoreboard.sv
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 01:32:47 on Apr 26,2026
+# vlog -reportprogress 300 controlUnit.v cu_transaction.sv cu_generator.sv cu_tb_top.sv cu_scoreboard.sv 
+# ** Note: (vlog-220) '/home/kloub/Desktop/PersonalProject/UVM/CLASS_BASED_VERIVICATION.mpf' is used as the ini file.
+# -- Compiling module controlUnit
+# -- Compiling package cu_transaction_sv_unit
+# -- Compiling package cu_generator_sv_unit
+# ** Error: ** while parsing file included at cu_tb_top.sv(2)
+# ** while parsing file included at cu_generator.sv(1)
+# ** at cu_transaction.sv(1): (vlog-2426) Typedef 'cu_transaction' multiply defined. Previous definition found at 'cu_transaction.sv(1)'.
+# ** Error: ** while parsing file included at cu_tb_top.sv(3)
+# ** while parsing file included at cu_scoreboard.sv(1)
+# ** at cu_transaction.sv(1): (vlog-2426) Typedef 'cu_transaction' multiply defined. Previous definition found at 'cu_transaction.sv(1)'.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(29): near ";": syntax error, unexpected ';', expecting ',' or ':'.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(47): near "6": syntax error, unexpected INTEGER NUMBER.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(47): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(48): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(49): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(50): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(51): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(53): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(54): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(55): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(56): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(57): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_scoreboard.sv(59): near "end": syntax error, unexpected end.
+# ** Error: ** while parsing file included at cu_scoreboard.sv(1)
+# ** at cu_transaction.sv(1): (vlog-2426) Typedef 'cu_transaction' multiply defined. Previous definition found at 'cu_transaction.sv(1)'.
+# ** Error: cu_scoreboard.sv(3): (vlog-2426) Typedef 'cu_scoreboard' multiply defined. Previous definition found at 'cu_scoreboard.sv(3)'.
+# ** Error: (vlog-13069) cu_scoreboard.sv(29): near ";": syntax error, unexpected ';', expecting ',' or ':'.
+# ** Error: (vlog-13069) cu_scoreboard.sv(47): near "6": syntax error, unexpected INTEGER NUMBER.
+# ** Error: (vlog-13069) cu_scoreboard.sv(47): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(48): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(49): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(50): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(51): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(53): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(54): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(55): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(56): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(57): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(59): near "end": syntax error, unexpected end.
+# End time: 01:32:48 on Apr 26,2026, Elapsed time: 0:00:01
+# Errors: 30, Warnings: 0
+# /home/kloub/altera_lite/25.1std/questa_fse/linux_x86_64/vlog failed.
+vlog controlUnit.v cu_transaction.sv cu_generator.sv cu_tb_top.sv cu_scoreboard.sv
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 01:45:26 on Apr 26,2026
+# vlog -reportprogress 300 controlUnit.v cu_transaction.sv cu_generator.sv cu_tb_top.sv cu_scoreboard.sv 
+# ** Note: (vlog-220) '/home/kloub/Desktop/PersonalProject/UVM/CLASS_BASED_VERIVICATION.mpf' is used as the ini file.
+# -- Compiling module controlUnit
+# -- Compiling package cu_transaction_sv_unit
+# ** Error: (vlog-13069) cu_generator.sv(18): near ";": syntax error, unexpected ';', expecting '('.
+# ** Error: cu_generator.sv(21): (vlog-2730) Undefined variable: 'tr'.
+# ** Error: (vlog-13069) cu_generator.sv(32): near ";": syntax error, unexpected ';', expecting '('.
+# ** Error: cu_generator.sv(44): Illegal declaration after the statement near line '32'.  Declarations must precede statements.  Look for stray semicolons.
+# ** Error: (vlog-13069) cu_generator.sv(47): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_generator.sv(51): near "end": syntax error, unexpected end.
+# ** Error: ** while parsing file included at cu_tb_top.sv(14)
+# ** at cu_scoreboard.sv(14): (vlog-2400) Identifier ('cu_transaction') found where a type or type identifier is required.
+# ** Error: ** while parsing file included at cu_tb_top.sv(14)
+# ** at cu_scoreboard.sv(65): (vlog-2400) Identifier ('cu_transaction') found where a type or type identifier is required.
+# ** Error: cu_tb_top.sv(70): End of source encountered before closing `ifdef region started at cu_tb_top.sv(8).
+# ** Error: cu_scoreboard.sv(3): (vlog-2426) Typedef 'cu_scoreboard' multiply defined. Previous definition found at 'cu_scoreboard.sv(3)'.
+# ** Error: (vlog-13069) cu_scoreboard.sv(29): near ";": syntax error, unexpected ';', expecting ',' or ':'.
+# ** Error: (vlog-13069) cu_scoreboard.sv(47): near "6": syntax error, unexpected INTEGER NUMBER.
+# ** Error: (vlog-13069) cu_scoreboard.sv(47): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(48): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(49): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(50): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(51): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(53): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(54): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(55): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(56): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(57): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(59): near "end": syntax error, unexpected end.
+# ** Error: cu_scoreboard.sv(109): End of source encountered before closing `ifdef region started at cu_tb_top.sv(8).
+# End time: 01:45:26 on Apr 26,2026, Elapsed time: 0:00:00
+# Errors: 24, Warnings: 0
+# /home/kloub/altera_lite/25.1std/questa_fse/linux_x86_64/vlog failed.
+vlog controlUnit.v cu_transaction.sv cu_generator.sv cu_tb_top.sv cu_scoreboard.sv
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 01:46:47 on Apr 26,2026
+# vlog -reportprogress 300 controlUnit.v cu_transaction.sv cu_generator.sv cu_tb_top.sv cu_scoreboard.sv 
+# ** Note: (vlog-220) '/home/kloub/Desktop/PersonalProject/UVM/CLASS_BASED_VERIVICATION.mpf' is used as the ini file.
+# -- Compiling module controlUnit
+# -- Compiling package cu_transaction_sv_unit
+# ** Error: (vlog-13069) cu_generator.sv(18): near ";": syntax error, unexpected ';', expecting '('.
+# ** Error: cu_generator.sv(21): (vlog-2730) Undefined variable: 'tr'.
+# ** Error: (vlog-13069) cu_generator.sv(32): near ";": syntax error, unexpected ';', expecting '('.
+# ** Error: cu_generator.sv(44): Illegal declaration after the statement near line '32'.  Declarations must precede statements.  Look for stray semicolons.
+# ** Error: (vlog-13069) cu_generator.sv(47): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_generator.sv(51): near "end": syntax error, unexpected end.
+# ** Error: ** while parsing file included at cu_tb_top.sv(14)
+# ** at cu_scoreboard.sv(14): (vlog-2400) Identifier ('cu_transaction') found where a type or type identifier is required.
+# ** Error: ** while parsing file included at cu_tb_top.sv(14)
+# ** at cu_scoreboard.sv(65): (vlog-2400) Identifier ('cu_transaction') found where a type or type identifier is required.
+# ** Error: cu_tb_top.sv(70): End of source encountered before closing `ifdef region started at cu_tb_top.sv(8).
+# ** Error: cu_scoreboard.sv(3): (vlog-2426) Typedef 'cu_scoreboard' multiply defined. Previous definition found at 'cu_scoreboard.sv(3)'.
+# ** Error: (vlog-13069) cu_scoreboard.sv(29): near ";": syntax error, unexpected ';', expecting ',' or ':'.
+# ** Error: (vlog-13069) cu_scoreboard.sv(47): near "6": syntax error, unexpected INTEGER NUMBER.
+# ** Error: (vlog-13069) cu_scoreboard.sv(47): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(48): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(49): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(50): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(51): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(53): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(54): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(55): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(56): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(57): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(59): near "end": syntax error, unexpected end.
+# ** Error: cu_scoreboard.sv(109): End of source encountered before closing `ifdef region started at cu_tb_top.sv(8).
+# End time: 01:46:47 on Apr 26,2026, Elapsed time: 0:00:00
+# Errors: 24, Warnings: 0
+# /home/kloub/altera_lite/25.1std/questa_fse/linux_x86_64/vlog failed.
+vlog controlUnit.v cu_transaction.sv cu_generator.sv cu_tb_top.sv cu_scoreboard.sv
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 01:49:24 on Apr 26,2026
+# vlog -reportprogress 300 controlUnit.v cu_transaction.sv cu_generator.sv cu_tb_top.sv cu_scoreboard.sv 
+# ** Note: (vlog-220) '/home/kloub/Desktop/PersonalProject/UVM/CLASS_BASED_VERIVICATION.mpf' is used as the ini file.
+# -- Compiling module controlUnit
+# -- Compiling package cu_transaction_sv_unit
+# -- Compiling package cu_generator_sv_unit
+# ** Error: ** while parsing file included at cu_tb_top.sv(14)
+# ** at cu_scoreboard.sv(14): (vlog-2400) Identifier ('cu_transaction') found where a type or type identifier is required.
+# ** Error: ** while parsing file included at cu_tb_top.sv(14)
+# ** at cu_scoreboard.sv(65): (vlog-2400) Identifier ('cu_transaction') found where a type or type identifier is required.
+# ** Error: cu_tb_top.sv(52): End of source encountered before closing `ifdef region started at cu_tb_top.sv(8).
+# ** Error: cu_scoreboard.sv(3): (vlog-2426) Typedef 'cu_scoreboard' multiply defined. Previous definition found at 'cu_scoreboard.sv(3)'.
+# ** Error: (vlog-13069) cu_scoreboard.sv(29): near ";": syntax error, unexpected ';', expecting ',' or ':'.
+# ** Error: (vlog-13069) cu_scoreboard.sv(47): near "6": syntax error, unexpected INTEGER NUMBER.
+# ** Error: (vlog-13069) cu_scoreboard.sv(47): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(48): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(49): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(50): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(51): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(53): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(54): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(55): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(56): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(57): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(59): near "end": syntax error, unexpected end.
+# ** Error: cu_scoreboard.sv(109): End of source encountered before closing `ifdef region started at cu_tb_top.sv(8).
+# End time: 01:49:25 on Apr 26,2026, Elapsed time: 0:00:01
+# Errors: 18, Warnings: 0
+# /home/kloub/altera_lite/25.1std/questa_fse/linux_x86_64/vlog failed.
+vlog controlUnit.v cu_transaction.sv cu_generator.sv cu_tb_top.sv cu_scoreboard.sv
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 01:50:45 on Apr 26,2026
+# vlog -reportprogress 300 controlUnit.v cu_transaction.sv cu_generator.sv cu_tb_top.sv cu_scoreboard.sv 
+# ** Note: (vlog-220) '/home/kloub/Desktop/PersonalProject/UVM/CLASS_BASED_VERIVICATION.mpf' is used as the ini file.
+# -- Compiling module controlUnit
+# -- Compiling package cu_transaction_sv_unit
+# -- Compiling package cu_generator_sv_unit
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(4)
+# ** at cu_scoreboard.sv(29): near ";": syntax error, unexpected ';', expecting ',' or ':'.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(4)
+# ** at cu_scoreboard.sv(47): near "6": syntax error, unexpected INTEGER NUMBER.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(4)
+# ** at cu_scoreboard.sv(47): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(4)
+# ** at cu_scoreboard.sv(48): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(4)
+# ** at cu_scoreboard.sv(49): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(4)
+# ** at cu_scoreboard.sv(50): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(4)
+# ** at cu_scoreboard.sv(51): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(4)
+# ** at cu_scoreboard.sv(53): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(4)
+# ** at cu_scoreboard.sv(54): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(4)
+# ** at cu_scoreboard.sv(55): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(4)
+# ** at cu_scoreboard.sv(56): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(4)
+# ** at cu_scoreboard.sv(57): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(4)
+# ** at cu_scoreboard.sv(59): near "end": syntax error, unexpected end.
+# ** Error: ** while parsing file included at cu_scoreboard.sv(1)
+# ** at cu_transaction.sv(3): (vlog-2426) Typedef 'cu_transaction' multiply defined. Previous definition found at 'cu_transaction.sv(3)'.
+# ** Error: cu_scoreboard.sv(3): (vlog-2426) Typedef 'cu_scoreboard' multiply defined. Previous definition found at 'cu_scoreboard.sv(3)'.
+# ** Error: (vlog-13069) cu_scoreboard.sv(29): near ";": syntax error, unexpected ';', expecting ',' or ':'.
+# ** Error: (vlog-13069) cu_scoreboard.sv(47): near "6": syntax error, unexpected INTEGER NUMBER.
+# ** Error: (vlog-13069) cu_scoreboard.sv(47): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(48): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(49): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(50): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(51): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(53): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(54): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(55): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(56): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(57): near "end": syntax error, unexpected end.
+# ** Error: (vlog-13069) cu_scoreboard.sv(59): near "end": syntax error, unexpected end.
+# End time: 01:50:46 on Apr 26,2026, Elapsed time: 0:00:01
+# Errors: 28, Warnings: 0
+# /home/kloub/altera_lite/25.1std/questa_fse/linux_x86_64/vlog failed.
+vlog controlUnit.v cu_transaction.sv cu_generator.sv cu_tb_top.sv cu_scoreboard.sv
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 01:53:07 on Apr 26,2026
+# vlog -reportprogress 300 controlUnit.v cu_transaction.sv cu_generator.sv cu_tb_top.sv cu_scoreboard.sv 
+# ** Note: (vlog-220) '/home/kloub/Desktop/PersonalProject/UVM/CLASS_BASED_VERIVICATION.mpf' is used as the ini file.
+# -- Compiling module controlUnit
+# -- Compiling package cu_transaction_sv_unit
+# -- Compiling package cu_generator_sv_unit
+# -- Compiling package cu_tb_top_sv_unit
+# -- Compiling module cu_tb_top
+# ** Error: cu_tb_top.sv(41): (vlog-2730) Undefined variable: 'I_beq'.
+# ** Error: cu_tb_top.sv(41): (vlog-2730) Undefined variable: 'shift'.
+# End time: 01:53:07 on Apr 26,2026, Elapsed time: 0:00:00
+# Errors: 2, Warnings: 0
+# /home/kloub/altera_lite/25.1std/questa_fse/linux_x86_64/vlog failed.
+vlog controlUnit.v cu_transaction.sv cu_generator.sv cu_tb_top.sv cu_scoreboard.sv
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 01:57:17 on Apr 26,2026
+# vlog -reportprogress 300 controlUnit.v cu_transaction.sv cu_generator.sv cu_tb_top.sv cu_scoreboard.sv 
+# ** Note: (vlog-220) '/home/kloub/Desktop/PersonalProject/UVM/CLASS_BASED_VERIVICATION.mpf' is used as the ini file.
+# -- Compiling module controlUnit
+# -- Compiling package cu_transaction_sv_unit
+# -- Compiling package cu_generator_sv_unit
+# -- Compiling package cu_tb_top_sv_unit
+# -- Compiling module cu_tb_top
+# -- Compiling package cu_scoreboard_sv_unit
+# 
+# Top level modules:
+# 	cu_tb_top
+# End time: 01:57:17 on Apr 26,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+.main clear
+vsim cu_tb_top
+# ** Note: (vsim-220) '/home/kloub/Desktop/PersonalProject/UVM/CLASS_BASED_VERIVICATION.mpf' is used as the ini file.
+# vsim cu_tb_top 
+# Start time: 01:58:02 on Apr 26,2026
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Note: (vopt-220) '/home/kloub/Desktop/PersonalProject/UVM/CLASS_BASED_VERIVICATION.mpf' is used as the ini file.
+# ** Warning: cu_tb_top.sv(15): (vopt-2241) Connection width does not match width of port 'aluop'. The port definition is at: controlUnit.v(5).
+# ** Warning: cu_tb_top.sv(15): (vopt-2685) [TFMPC] - Too few port connections for 'dut'.  Expected 14, found 12.
+# ** Warning: cu_tb_top.sv(15): (vopt-2718) [TFMPC] - Missing connection for port 'shift'.
+# ** Warning: cu_tb_top.sv(15): (vopt-2718) [TFMPC] - Missing connection for port 'I_beq'.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=4.
+# Loading sv_std.std
+# Loading work.cu_tb_top_sv_unit(fast)
+# Loading work.cu_tb_top(fast)
+# ** Error (suppressible): (vsim-12460) Illegal assignment to class sv_std.std::mailbox #() from class sv_std.std::mailbox #(class work.cu_tb_top_sv_unit::cu_transaction) can result in simulation time crashes. This error message was added in the 2025.1 release.
+#    Time: 0 ns  Iteration: 0  Instance: /cu_tb_top File: cu_tb_top.sv Line: 34
+# ** Error (suppressible): (vsim-12460) Illegal assignment to class sv_std.std::mailbox #() from class sv_std.std::mailbox #(class work.cu_tb_top_sv_unit::cu_transaction) can result in simulation time crashes. This error message was added in the 2025.1 release.
+#    Time: 0 ns  Iteration: 0  Instance: /cu_tb_top File: cu_tb_top.sv Line: 47
+# Error loading design
+# End time: 01:58:02 on Apr 26,2026, Elapsed time: 0:00:00
+# Errors: 2, Warnings: 6
+vsim cu_tb_top
+# ** Note: (vsim-220) '/home/kloub/Desktop/PersonalProject/UVM/CLASS_BASED_VERIVICATION.mpf' is used as the ini file.
+# vsim cu_tb_top 
+# Start time: 02:01:16 on Apr 26,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt1
+# Loading sv_std.std
+# Loading work.cu_tb_top_sv_unit(fast)
+# Loading work.cu_tb_top(fast)
+# ** Error (suppressible): (vsim-12460) Illegal assignment to class sv_std.std::mailbox #() from class sv_std.std::mailbox #(class work.cu_tb_top_sv_unit::cu_transaction) can result in simulation time crashes. This error message was added in the 2025.1 release.
+#    Time: 0 ns  Iteration: 0  Instance: /cu_tb_top File: cu_tb_top.sv Line: 34
+# ** Error (suppressible): (vsim-12460) Illegal assignment to class sv_std.std::mailbox #() from class sv_std.std::mailbox #(class work.cu_tb_top_sv_unit::cu_transaction) can result in simulation time crashes. This error message was added in the 2025.1 release.
+#    Time: 0 ns  Iteration: 0  Instance: /cu_tb_top File: cu_tb_top.sv Line: 47
+# Error loading design
+# End time: 02:01:16 on Apr 26,2026, Elapsed time: 0:00:00
+# Errors: 2, Warnings: 1
+vlog controlUnit.v cu_transaction.sv cu_generator.sv cu_tb_top.sv cu_scoreboard.sv
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 02:01:20 on Apr 26,2026
+# vlog -reportprogress 300 controlUnit.v cu_transaction.sv cu_generator.sv cu_tb_top.sv cu_scoreboard.sv 
+# ** Note: (vlog-220) '/home/kloub/Desktop/PersonalProject/UVM/CLASS_BASED_VERIVICATION.mpf' is used as the ini file.
+# -- Compiling module controlUnit
+# -- Compiling package cu_transaction_sv_unit
+# -- Compiling package cu_generator_sv_unit
+# -- Compiling package cu_tb_top_sv_unit
+# -- Compiling module cu_tb_top
+# -- Compiling package cu_scoreboard_sv_unit
+# 
+# Top level modules:
+# 	cu_tb_top
+# End time: 02:01:20 on Apr 26,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim cu_tb_top
+# ** Note: (vsim-220) '/home/kloub/Desktop/PersonalProject/UVM/CLASS_BASED_VERIVICATION.mpf' is used as the ini file.
+# vsim cu_tb_top 
+# Start time: 02:01:22 on Apr 26,2026
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Note: (vopt-220) '/home/kloub/Desktop/PersonalProject/UVM/CLASS_BASED_VERIVICATION.mpf' is used as the ini file.
+# Loading sv_std.std
+# Loading work.cu_tb_top_sv_unit(fast)
+# Loading work.cu_tb_top(fast)
+# ** Error: (vsim-8804) Illegal to call task "put" in function "gen_random" as it has delay or DPI task call.
+# Called tasks are:
+# 	put (/home/kloub/altera_lite/25.1std/questa_fse/linux_x86_64/../verilog_src/std/std.sv:39)
+#    Time: 0 ns  Iteration: 0  Instance: /cu_tb_top File: cu_generator.sv Line: 20
+# ** Error: (vsim-8804) Illegal to call task "put" in function "gen_directed" as it has delay or DPI task call.
+# Called tasks are:
+# 	put (/home/kloub/altera_lite/25.1std/questa_fse/linux_x86_64/../verilog_src/std/std.sv:39)
+#    Time: 0 ns  Iteration: 0  Instance: /cu_tb_top File: cu_generator.sv Line: 39
+# ** Error: (vsim-8804) Illegal to call task "put" in function "gen_directed" as it has delay or DPI task call.
+# Called tasks are:
+# 	put (/home/kloub/altera_lite/25.1std/questa_fse/linux_x86_64/../verilog_src/std/std.sv:39)
+#    Time: 0 ns  Iteration: 0  Instance: /cu_tb_top File: cu_generator.sv Line: 44
+# Error loading design
+# End time: 02:01:23 on Apr 26,2026, Elapsed time: 0:00:01
+# Errors: 3, Warnings: 1
+vlog controlUnit.v cu_transaction.sv cu_generator.sv cu_tb_top.sv cu_scoreboard.sv
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 02:04:50 on Apr 26,2026
+# vlog -reportprogress 300 controlUnit.v cu_transaction.sv cu_generator.sv cu_tb_top.sv cu_scoreboard.sv 
+# ** Note: (vlog-220) '/home/kloub/Desktop/PersonalProject/UVM/CLASS_BASED_VERIVICATION.mpf' is used as the ini file.
+# -- Compiling module controlUnit
+# -- Compiling package cu_transaction_sv_unit
+# -- Compiling package cu_generator_sv_unit
+# -- Compiling package cu_tb_top_sv_unit
+# -- Compiling module cu_tb_top
+# -- Compiling package cu_scoreboard_sv_unit
+# 
+# Top level modules:
+# 	cu_tb_top
+# End time: 02:04:50 on Apr 26,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim cu_tb_top
+# ** Note: (vsim-220) '/home/kloub/Desktop/PersonalProject/UVM/CLASS_BASED_VERIVICATION.mpf' is used as the ini file.
+# vsim cu_tb_top 
+# Start time: 02:04:52 on Apr 26,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt1
+# Loading sv_std.std
+# Loading work.cu_tb_top_sv_unit(fast)
+# Loading work.cu_tb_top(fast)
+# ** Error: (vsim-8804) Illegal to call task "put" in function "gen_random" as it has delay or DPI task call.
+# Called tasks are:
+# 	put (/home/kloub/altera_lite/25.1std/questa_fse/linux_x86_64/../verilog_src/std/std.sv:39)
+#    Time: 0 ns  Iteration: 0  Instance: /cu_tb_top File: cu_generator.sv Line: 20
+# ** Error: (vsim-8804) Illegal to call task "put" in function "gen_directed" as it has delay or DPI task call.
+# Called tasks are:
+# 	put (/home/kloub/altera_lite/25.1std/questa_fse/linux_x86_64/../verilog_src/std/std.sv:39)
+#    Time: 0 ns  Iteration: 0  Instance: /cu_tb_top File: cu_generator.sv Line: 39
+# ** Error: (vsim-8804) Illegal to call task "put" in function "gen_directed" as it has delay or DPI task call.
+# Called tasks are:
+# 	put (/home/kloub/altera_lite/25.1std/questa_fse/linux_x86_64/../verilog_src/std/std.sv:39)
+#    Time: 0 ns  Iteration: 0  Instance: /cu_tb_top File: cu_generator.sv Line: 44
+# Error loading design
+# End time: 02:04:52 on Apr 26,2026, Elapsed time: 0:00:00
+# Errors: 3, Warnings: 1
+vlog controlUnit.v cu_transaction.sv cu_generator.sv cu_tb_top.sv cu_scoreboard.sv
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 02:05:14 on Apr 26,2026
+# vlog -reportprogress 300 controlUnit.v cu_transaction.sv cu_generator.sv cu_tb_top.sv cu_scoreboard.sv 
+# ** Note: (vlog-220) '/home/kloub/Desktop/PersonalProject/UVM/CLASS_BASED_VERIVICATION.mpf' is used as the ini file.
+# -- Compiling module controlUnit
+# -- Compiling package cu_transaction_sv_unit
+# ** Error: cu_generator.sv(13): (vlog-13530) Failed to find the name 'gen_random' in scope 'mailbox' at verilog_src/std/std.sv(19).
+# ** Error: (vlog-13069) cu_generator.sv(13): near "gen_random": syntax error, unexpected IDENTIFIER, expecting ::.
+# ** Error: ** while parsing file included at cu_tb_top.sv(2)
+# ** at cu_transaction.sv(3): (vlog-2426) Typedef 'cu_transaction' multiply defined. Previous definition found at 'cu_transaction.sv(3)'.
+# ** Error: ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_generator.sv(6): (vlog-2426) Typedef 'cu_generator' multiply defined. Previous definition found at 'cu_generator.sv(6)'.
+# ** Error: ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_generator.sv(13): (vlog-13530) Failed to find the name 'gen_random' in scope 'mailbox' at verilog_src/std/std.sv(19).
+# ** Error: (vlog-13069) ** while parsing file included at cu_tb_top.sv(3)
+# ** at cu_generator.sv(13): near "gen_random": syntax error, unexpected IDENTIFIER, expecting ::.
+# ** Error: ** while parsing file included at cu_scoreboard.sv(1)
+# ** at cu_transaction.sv(3): (vlog-2426) Typedef 'cu_transaction' multiply defined. Previous definition found at 'cu_transaction.sv(3)'.
+# End time: 02:05:14 on Apr 26,2026, Elapsed time: 0:00:00
+# Errors: 7, Warnings: 0
+# /home/kloub/altera_lite/25.1std/questa_fse/linux_x86_64/vlog failed.
+vlog controlUnit.v cu_transaction.sv cu_generator.sv cu_tb_top.sv cu_scoreboard.sv
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 02:08:06 on Apr 26,2026
+# vlog -reportprogress 300 controlUnit.v cu_transaction.sv cu_generator.sv cu_tb_top.sv cu_scoreboard.sv 
+# ** Note: (vlog-220) '/home/kloub/Desktop/PersonalProject/UVM/CLASS_BASED_VERIVICATION.mpf' is used as the ini file.
+# -- Compiling module controlUnit
+# -- Compiling package cu_transaction_sv_unit
+# -- Compiling package cu_generator_sv_unit
+# -- Compiling package cu_tb_top_sv_unit
+# -- Compiling module cu_tb_top
+# ** Error: cu_tb_top.sv(34): 'gen_directed' is not a function name.
+# ** Error: cu_tb_top.sv(47): 'gen_random' is not a function name.
+# End time: 02:08:06 on Apr 26,2026, Elapsed time: 0:00:00
+# Errors: 2, Warnings: 0
+# /home/kloub/altera_lite/25.1std/questa_fse/linux_x86_64/vlog failed.
+vlog controlUnit.v cu_transaction.sv cu_generator.sv cu_tb_top.sv cu_scoreboard.sv
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 02:09:36 on Apr 26,2026
+# vlog -reportprogress 300 controlUnit.v cu_transaction.sv cu_generator.sv cu_tb_top.sv cu_scoreboard.sv 
+# ** Note: (vlog-220) '/home/kloub/Desktop/PersonalProject/UVM/CLASS_BASED_VERIVICATION.mpf' is used as the ini file.
+# -- Compiling module controlUnit
+# -- Compiling package cu_transaction_sv_unit
+# -- Compiling package cu_generator_sv_unit
+# -- Compiling package cu_tb_top_sv_unit
+# -- Compiling module cu_tb_top
+# -- Compiling package cu_scoreboard_sv_unit
+# 
+# Top level modules:
+# 	cu_tb_top
+# End time: 02:09:36 on Apr 26,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+vsim cu_tb_top
+# ** Note: (vsim-220) '/home/kloub/Desktop/PersonalProject/UVM/CLASS_BASED_VERIVICATION.mpf' is used as the ini file.
+# vsim cu_tb_top 
+# Start time: 02:09:38 on Apr 26,2026
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# ** Note: (vopt-220) '/home/kloub/Desktop/PersonalProject/UVM/CLASS_BASED_VERIVICATION.mpf' is used as the ini file.
+# Loading sv_std.std
+# Loading work.cu_tb_top_sv_unit(fast)
+# Loading work.cu_tb_top(fast)
+run -all
+# 
+# === Directed Test ===
+# PASS | opcode=000000 func=001000  aluop=0000 regwrite=0
+# PASS | opcode=000000 func=000000  aluop=1000 regwrite=1
+# PASS | opcode=000000 func=000010  aluop=1001 regwrite=1
+# PASS | opcode=000000 func=100101  aluop=0000 regwrite=1
+# PASS | opcode=000000 func=100100  aluop=0001 regwrite=1
+# PASS | opcode=000000 func=100110  aluop=0010 regwrite=1
+# PASS | opcode=000000 func=100000  aluop=0011 regwrite=1
+# PASS | opcode=000000 func=100111  aluop=0100 regwrite=1
+# PASS | opcode=000000 func=000101  aluop=0101 regwrite=1
+# PASS | opcode=000000 func=100010  aluop=0111 regwrite=1
+# PASS | opcode=001101 func=000000  aluop=0000 regwrite=1
+# PASS | opcode=001100 func=000000  aluop=0001 regwrite=1
+# PASS | opcode=001101 func=000000  aluop=0000 regwrite=1
+# PASS | opcode=001000 func=000000  aluop=0011 regwrite=1
+# PASS | opcode=001010 func=000000  aluop=0110 regwrite=1
+# PASS | opcode=100101 func=000000  aluop=0000 regwrite=0
+# PASS | opcode=101011 func=000000  aluop=0011 regwrite=0
+# PASS | opcode=000100 func=000000  aluop=0000 regwrite=0
+# PASS | opcode=000101 func=000000  aluop=0000 regwrite=0
+# PASS | opcode=000010 func=000000  aluop=0000 regwrite=0
+# PASS | opcode=000011 func=000000  aluop=0000 regwrite=1
+# 
+# === Random Test ===
+# ** Error: Failure to checkout svverification license feature.
+# ** Fatal: (vsim-7099) Unable to check out a verification license for the randomize() feature.
+# 
+#    Time: 210 ns  Iteration: 0  Process: /cu_tb_top/#INITIAL#28 File: cu_generator.sv Line: 17
+# Fatal error in Task cu_tb_top_sv_unit/cu_generator::gen_random at cu_generator.sv line 17
+# 
+# HDL call sequence:
+# Stopped at cu_generator.sv 17 Task cu_tb_top_sv_unit/cu_generator::gen_random
+# called from  cu_tb_top.sv 50  
+# 
+# End time: 11:58:28 on Apr 27,2026, Elapsed time: 33:48:50
+# Errors: 2, Warnings: 2
